@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "generated": "2026-12-19T09:52:03Z",
+ "mode": "full",
+ "fates": {
+  "hospitals": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [
+  "hospitals: nearest frame is 3246.1 h old, past its 3240 h budget \u2014 upstream has nothing newer"
+ ],
+ "behind": [],
+ "tile_keys": {}
+}
