@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "hospitals",
+ "title": "US hospitals, USGS's National Structures Dataset with CMS's Hospital General Information",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T09:52:57Z",
+ "began": "2026-12-26T09:52:39Z",
+ "updated": "2026-12-19T15:15:11Z",
+ "hour": "2026-11-23T03:05:45Z",
+ "modelRun": null,
+ "source": "USGS National Structures Dataset; CMS Hospital General Information; websites \u00a9 OpenStreetMap contributors (ODbL)",
+ "hours": [
+  "2026-11-23T03:05:45Z"
+ ],
+ "files": {
+  "hospitals-osm.json": {
+   "bytes": 931569
+  },
+  "hospitals.json": {
+   "bytes": 1975016,
+   "sha256": "8674e2b38f6ad6d4450b7a604bbc5dff74b602a37565f5e1da963591362881d2"
+  }
+ },
+ "trees": {
+  "land/hospitals": "6f13cc1959ef"
+ }
+}

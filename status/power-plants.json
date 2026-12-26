@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "power-plants",
+ "title": "US power plants, EIA's monthly generator inventory (Form EIA-860M)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T09:52:57Z",
+ "began": "2026-12-26T09:52:39Z",
+ "updated": "2026-12-23T09:40:47Z",
+ "hour": "2026-11-30T00:00:00Z",
+ "modelRun": null,
+ "source": "U.S. Energy Information Administration",
+ "hours": [
+  "2026-11-30T00:00:00Z"
+ ],
+ "files": {
+  "power-plants.json": {
+   "bytes": 2760048,
+   "sha256": "eb546f17ec5ae8dcdf6ec90febb1e5d3b15727aab0ca2d6343ac01c000512af3"
+  }
+ },
+ "trees": {
+  "land/power-plants": "b04c5d5ee6cc"
+ }
+}

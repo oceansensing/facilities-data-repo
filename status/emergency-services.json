@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "emergency-services",
+ "title": "US police, fire and EMS stations and ambulance services, USGS's National Structures Dataset",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T09:52:57Z",
+ "began": "2026-12-26T09:52:39Z",
+ "updated": "2026-12-23T09:40:47Z",
+ "hour": "2026-11-23T12:43:01Z",
+ "modelRun": null,
+ "source": "U.S. Geological Survey, National Structures Dataset",
+ "hours": [
+  "2026-11-23T12:43:01Z"
+ ],
+ "files": {
+  "emergency-services.json": {
+   "bytes": 15166300,
+   "sha256": "c55cfce3fdc1b1ae00c8dbb13e4b4f78c094875c8a43f8760cbc8a5ffa4921ab"
+  }
+ },
+ "trees": {
+  "land/emergency-services": "e3eab9e7d436"
+ }
+}

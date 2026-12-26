@@ -1,0 +1,98 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T09:52:57Z",
+ "mode": "full",
+ "run": {
+  "id": "51930684179",
+  "url": "https://github.com/oceansensing/facilities-data-repo/actions/runs/51930684179"
+ },
+ "schedule": {
+  "crons": [
+   "47 9 * * *"
+  ],
+  "longestGapHours": 24.0
+ },
+ "products": {
+  "hospitals": {
+   "title": "US hospitals, USGS's National Structures Dataset with CMS's Hospital General Information",
+   "roots": [
+    "hospitals.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T09:52:57Z",
+   "updated": "2026-12-19T15:15:11Z",
+   "hour": "2026-11-23T03:05:45Z",
+   "modelRun": null,
+   "source": "USGS National Structures Dataset; CMS Hospital General Information; websites \u00a9 OpenStreetMap contributors (ODbL)",
+   "hours": [
+    "2026-11-23T03:05:45Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 798.79,
+   "nearestOffsetHours": 798.79
+  },
+  "emergency-services": {
+   "title": "US police, fire and EMS stations and ambulance services, USGS's National Structures Dataset",
+   "roots": [
+    "emergency-services.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T09:52:57Z",
+   "updated": "2026-12-23T09:40:47Z",
+   "hour": "2026-11-23T12:43:01Z",
+   "modelRun": null,
+   "source": "U.S. Geological Survey, National Structures Dataset",
+   "hours": [
+    "2026-11-23T12:43:01Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 789.17,
+   "nearestOffsetHours": 789.17
+  },
+  "power-plants": {
+   "title": "US power plants, EIA's monthly generator inventory (Form EIA-860M)",
+   "roots": [
+    "power-plants.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T09:52:57Z",
+   "updated": "2026-12-23T09:40:47Z",
+   "hour": "2026-11-30T00:00:00Z",
+   "modelRun": null,
+   "source": "U.S. Energy Information Administration",
+   "hours": [
+    "2026-11-30T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 633.88,
+   "nearestOffsetHours": 633.88
+  },
+  "levees": {
+   "title": "US levees and floodwalls, their heights above NAVD 88 where they agree with the ground (USACE, National Levee Database)",
+   "roots": [
+    "levees.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T09:52:57Z",
+   "updated": "2026-12-24T07:57:23Z",
+   "hour": "2026-12-24T07:47:44Z",
+   "modelRun": null,
+   "source": "USACE, National Levee Database",
+   "hours": [
+    "2026-12-24T07:47:44Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 50.09,
+   "nearestOffsetHours": 50.09
+  }
+ }
+}
