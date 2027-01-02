@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T09:52:59Z",
+ "mode": "full",
+ "fates": {
+  "hospitals": "fresh",
+  "emergency-services": "fresh",
+  "power-plants": "fresh",
+  "levees": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

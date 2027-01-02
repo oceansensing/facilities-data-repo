@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "levees",
+ "title": "US levees and floodwalls, their heights above NAVD 88 where they agree with the ground (USACE, National Levee Database)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T09:52:59Z",
+ "began": "2027-01-02T09:52:46Z",
+ "updated": "2027-01-01T17:26:26Z",
+ "hour": "2027-01-01T17:20:38Z",
+ "modelRun": null,
+ "source": "USACE, National Levee Database",
+ "hours": [
+  "2027-01-01T17:20:38Z"
+ ],
+ "files": {
+  "levees.json": {
+   "bytes": 20392281,
+   "sha256": "aa38e1fbf4fe40647be9d67acbde28827091b76650a58e3006aaa85ebc58fd92"
+  }
+ },
+ "trees": {
+  "land/levees": "baaba160f42b"
+ }
+}
